@@ -8,8 +8,10 @@ Jedan deo baze je iskoriscen iz vec postojeceg dataset-a (Rock Paper Scissors Da
 2. **Izbor modela**
 Razmatrana su 4 modela:
  1. Inicijalni model: 
-    **1 sloj:** Konvolucioni sloj sa 64 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom\\
+    **1 sloj:** Konvolucioni sloj sa 64 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom
+
     **2 sloj:** Konvolucioni sloj sa 32 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom
+
     **3 sloj:** Agregacioni sloj koji vrši redukciju slojeva svodjenjem blokova zadatih večina na njihove maksimalne vrednosti i velicinom bloka 2x2
     **4 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu 
     **5 sloj:** Flatten funkcija koja se koristi za transformisanje matrica u vektore
