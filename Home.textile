@@ -34,7 +34,43 @@ Razmatrana su 4 modela:
        **9 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 128 i **ReLu** aktivacionom funkcijom
        **10 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu
        **11 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i **softmax** aktivacionom funkcijom
- 
+
+3. Izbor najbolje konfiguracije
+   **1 sloj:** Agregacioni sloj koji vrši redukciju slojeva svodjenjem blokova zadatih večina na njihove maksimalne vrednosti, velicinom bloka 6x6 i 
+               strides 3
+   **Naredni sloj:** Bira se broj konvolucionih slojeva, od 0 do 3, sa [16,32,64] filtera
+   **Naredni sloj:** Agregacioni sloj koji vrši redukciju slojeva svodjenjem blokova zadatih večina na njihove maksimalne vrednosti, velicinom bloka 2x2 
+   **Naredni sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz 
+                     mrezu 
+   **Naredni sloj:** Flatten funkcija koja se koristi za transformisanje matrica u vektore
+   **Naredni sloj:** Potpuno povezan sloj sa brojem izlaznih neurona [64, 128, 256, 512, 1024] i *ReLu* aktivacionom funkcijom
+   **Naredni sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i *softmax* aktivacionom funkcijom
+4. AlexNet model
+ **1 sloj:** Konvolutivni sloj sa 96 filtera, kernelom veličine 11x11, sa horizontalnim i vertikalnim pomerajem velicine 4 i uokvirenjem tipa "same"
+ **2 sloj:** Sloj Batch normalizacije
+ **3 sloj:** Agregacioni sloj koji vrši redukciju slojeva svođenjem blokova zadatih večina na njihove maksimalne vrednosti, veličinom bloka 2x2,  sa horizontalnim i vertikalnim pomerajem velicine 2 i uokvirenjem tipa "same"
+ **4 sloj:** Konvolutivni sloj sa 256 filtera, kernelom veličine 5x5, sa horizontalnim i vertikalnim pomerajem velicine 1
+ **5 sloj:** Sloj Batch normalizacije
+ **6 sloj:** Kao i treći sloj
+ **7 sloj:** Konvolutivni sloj sa 384 filtera, kernelom veličine 3x3, sa horizontalnim i vertikalnim pomerajem velicine 1 i uokvirenjem tipa "same"
+ **8 sloj:** Sloj Batch normalizacije
+ **9 sloj:** Kao i sedmi sloj
+ **10 sloj:** Kao i osmi sloj
+ **11 sloj:** Konvolutivni sloj sa 256 filtera, kernelom veličine 3x3, sa horizontalnim i vertikalnim pomerajem velicine 1 i uokvirenjem tipa "same"
+ **12 sloj:** Sloj Batch normalizacije
+ **13 sloj:** Kao i treći sloj
+ **14 sloj:** Flatten sloj koji se koristi za transformisanje matrica u vektore
+ **15 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 4096
+ **16 sloj:** Sloj Batch normalizacije
+ **17 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu 
+ **18 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 4096
+ **19 sloj:** Sloj Batch normalizacije
+ **20 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu 
+ **21 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 1000
+ **22 sloj:** Sloj Batch normalizacije
+ **23 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu 
+ **24 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i softmax aktivacionom funkcijom
+ **25 sloj:** Sloj Batch normalizacije
 
 3. **Obucavanje**
 4. **Testiranje**
