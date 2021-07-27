@@ -6,12 +6,10 @@
 Jedan deo baze je iskoriscen iz vec postojeceg dataset-a (Rock Paper Scissors Dataset), zatim je baza dopunjena nedostajucim oblicima (lizard, spock), a postojeci oblici su dopunjeni odgovarajucim slikama. Za formiranje novih podataka koriscen je [Python skript](https://github.com/SouravJohar/rock-paper-scissors/blob/master/gather_images.py?fbclid=IwAR2b7Anq5vXhFP_A-YYDegejXPx6B8IkiH-tDFeYZIqVKFd3D9SjOxGvfjU) koji implementira image capture. Dataset sadrzi 3000 slika, gde svaka klasa ima po 300 slika. Radi uskladjenosti dimenzija vec postojeceg dataset-a i novoformiranih slika napisan je kod u Python-u. Nakon toga su promesane slike(kako bismo izbegli da na primer u skupu za testiranje zavrse podaci koji se odnose samo na lizard). Zatim je izdvojen skup slika i skup ciljne promenljive. Sledeci korak je bio podela podataka na skup za obucavanje, validaciju i testiranje, normalizacija podataka i na kraju one-hot kodiranje ciljne promenljive. 
 
 2. **Izbor modela**
+
 Razmatrana su 4 modela:
  1. Inicijalni model: 
-
-    **1 sloj:** Konvolucioni sloj sa 64 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom
-
-    **2 sloj:** Konvolucioni sloj sa 32 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom
+    **1 sloj:** Konvolucioni sloj sa 64 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom  **2 sloj:** Konvolucioni sloj sa 32 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom
 
     **3 sloj:** Agregacioni sloj koji vrši redukciju slojeva svodjenjem blokova zadatih večina na njihove maksimalne vrednosti i velicinom bloka 2x2
 
