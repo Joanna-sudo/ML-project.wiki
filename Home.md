@@ -66,6 +66,7 @@ Razmatrana su 4 modela:
  **24 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i softmax aktivacionom funkcijom\
  **25 sloj:** Sloj Batch normalizacije\
 
+Takodje, prikazan je grafik spornih klasifikacija za prva 3 modela i dat bar plot koji uporedjuje sva 4 modela na osnovu F1 score-a. Na kraju je prikazano kako drugi model radi u slucaju da imamo slike u boji.
 ## 3. **Obucavanje**
 ## 4. **Testiranje**
 ## 5. **Implementacija logike za igru**
