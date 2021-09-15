@@ -8,7 +8,7 @@ Prvobitna ideja bila je da se jedan deo baze preuzme iz vec postojeceg dataset-a
 
 Razmatrana su 4 modela:
 1. Inicijalni model:\
- **1 sloj:** Konvolutivni sloj sa 64 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom\ 
+ **1 sloj:** Konvolutivni sloj sa 64 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom\
  **2 sloj:** Konvolutivni sloj sa 32 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom\
  **3 sloj:** Agregacioni sloj koji vrši redukciju slojeva svodjenjem blokova zadatih večina na njihove maksimalne vrednosti i velicinom bloka 2x2\
  **4 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu\
