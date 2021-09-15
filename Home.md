@@ -14,7 +14,7 @@ Razmatrana su 4 modela:
  **4 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu\
  **5 sloj:** Flatten funkcija koja se koristi za transformisanje matrica u vektore\
  **6 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 128 i **ReLu** aktivacionom funkcijom\
- **7 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i **softmax** aktivacionom funkcijom\
+ **7 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i **softmax** aktivacionom funkcijom
     
 2. Drugi model:\
  **1 sloj:** Konvolutivni sloj sa 32 filtera, kernelom veličine 3x3 i **ReLu** aktivacionom funkcijom\
@@ -27,7 +27,7 @@ Razmatrana su 4 modela:
  **8 sloj:** Flatten funkcija koja se koristi za transformisanje matrica u vektore\
  **9 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 128 i **ReLu** aktivacionom funkcijom\
  **10 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu\
- **11 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i **softmax** aktivacionom funkcijom\
+ **11 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i **softmax** aktivacionom funkcijom
 
 3. Izbor najbolje konfiguracije\
  **1 sloj:** Agregacioni sloj koji vrši redukciju slojeva svodjenjem blokova zadatih večina na njihove maksimalne vrednosti, velicinom bloka 6x6 i sa 
@@ -38,7 +38,8 @@ Razmatrana su 4 modela:
  mrezu\
  **Naredni sloj:** Flatten funkcija koja se koristi za transformisanje matrica u vektore\
  **Naredni sloj:** Potpuno povezan sloj sa brojem izlaznih neurona [64, 128, 256, 512, 1024] i *ReLu* aktivacionom funkcijom\
- **Naredni sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i *softmax* aktivacionom funkcijom\
+ **Naredni sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i *softmax* aktivacionom funkcijom
+
 4. AlexNet model\
  **1 sloj:** Konvolutivni sloj sa 96 filtera, kernelom veličine 11x11, sa horizontalnim i vertikalnim pomerajem velicine 4 i uokvirenjem tipa "same"\
  **2 sloj:** Sloj Batch normalizacije\
@@ -56,7 +57,7 @@ Razmatrana su 4 modela:
  **14 sloj:** Flatten sloj koji se koristi za transformisanje matrica u vektore\
  **15 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 4096\
  **16 sloj:** Sloj Batch normalizacije\
- **17 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu\ 
+ **17 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu\
  **18 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 4096\
  **19 sloj:** Sloj Batch normalizacije\
  **20 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu\
@@ -64,7 +65,7 @@ Razmatrana su 4 modela:
  **22 sloj:** Sloj Batch normalizacije\
  **23 sloj:** Dropout sloj je tehnika regularizacije kojom iskljucujemo nasumicno odabrane neurone i omogucavamo drugaciji protok podataka kroz mrezu\
  **24 sloj:** Potpuno povezan sloj sa brojem izlaznih neurona 6 i softmax aktivacionom funkcijom\
- **25 sloj:** Sloj Batch normalizacije\
+ **25 sloj:** Sloj Batch normalizacije
 
 Takodje, prikazan je grafik spornih klasifikacija za prva 3 modela i dat bar plot koji uporedjuje sva 4 modela na osnovu F1 score-a. Na kraju je prikazano kako drugi model radi u slucaju da imamo slike u boji.
 ## 3. **Obucavanje**
